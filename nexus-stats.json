@@ -1,0 +1,50 @@
+{
+  "fetched_at": "2026-11-28T10:07:47Z",
+  "uploader": "evilbananas",
+  "member_id": 3917721,
+  "total_mods": 3,
+  "mods": [
+    {
+      "modId": 87,
+      "name": "Skip Intro",
+      "game": {
+        "domainName": "finalfantasyresonance",
+        "name": "Final Fantasy Resonance"
+      },
+      "downloads": 682,
+      "endorsements": 19,
+      "createdAt": "2026-10-24T20:18:01Z",
+      "updatedAt": "2026-10-29T17:44:44Z",
+      "version": "1.0.1",
+      "status": "published"
+    },
+    {
+      "modId": 99,
+      "name": "Gamepad Icon Swap - PS5 PS4 Switch Icons",
+      "game": {
+        "domainName": "finalfantasyresonance",
+        "name": "Final Fantasy Resonance"
+      },
+      "downloads": 268,
+      "endorsements": 5,
+      "createdAt": "2026-10-25T09:33:46Z",
+      "updatedAt": "2026-10-29T17:51:33Z",
+      "version": "1.0.1",
+      "status": "published"
+    },
+    {
+      "modId": 305,
+      "name": "Skip Intro",
+      "game": {
+        "domainName": "trepang2",
+        "name": "Trepang2"
+      },
+      "downloads": 58,
+      "endorsements": 1,
+      "createdAt": "2026-10-19T07:12:20Z",
+      "updatedAt": "2026-10-19T11:36:57Z",
+      "version": "1.0.1",
+      "status": "published"
+    }
+  ]
+}
