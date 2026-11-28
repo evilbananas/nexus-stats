@@ -2,7 +2,7 @@ name: Update Nexus stats
 
 on:
   schedule:
-    - cron: '23 4 * * *'   # daily, 04:23 UTC
+    - cron: '37 6 * * *'   # daily, 06:37 UTC
   workflow_dispatch:
 
 permissions:
